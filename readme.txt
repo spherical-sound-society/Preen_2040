@@ -41,3 +41,11 @@ Randomizer (BUTTON RIGHT)
 It reads USB Midi and you can play it polyphonically with a MIDI Keyboard. Tested in Ableton and VCV Rack, but should work with any. Just send the midi to "Preen 2040"
 
 It is open source, so you can fork it and do you own take on it. I would love to see what people create. There´s plenty of space to hack, refine and recombine.
+
+// HOW TO UPLOAD THE FIRMWARE
+
+To upload  the firmware in your Fluorine or Omnicyclone just connect it to the computer with a USB C cable.
+
+Then, press BOOT, without releaseing it press RESET. Release RESET, release BOOT.
+
+A window will open in your computer. Just drag the firmware that you want to install to that window and you are ready to play it.
